@@ -28,7 +28,7 @@ h3{font-weight:700;font-size:1.1875rem;line-height:1.25}
 .top-ig{display:flex;align-items:center;gap:.5em}
 
 /* A placa pintada da fachada, em tamanho de parede */
-.hero{--t:clamp(4rem,10.5vw,13rem);position:relative;min-height:min(100svh,860px);display:grid;grid-template-columns:minmax(0,1fr);align-content:end;overflow:hidden;padding-top:96px}
+.hero{--t:clamp(4rem,10.2vw,13rem);position:relative;min-height:min(100svh,860px);display:grid;grid-template-columns:minmax(0,1fr);align-content:end;overflow:hidden;padding-top:96px}
 h1{position:relative;grid-area:1/1;align-self:end;font-weight:900;font-size:var(--t);letter-spacing:-.045em;line-height:.8;text-transform:uppercase}
 .nome{display:block;padding:0 var(--m) .14em}
 .faixa{display:block;background:var(--placa);color:#000;font-size:.655em;letter-spacing:-.035em;padding:.2em var(--m) .19em;animation:faixa .9s cubic-bezier(.7,0,.2,1) both}
